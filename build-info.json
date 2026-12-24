@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-24T01:03:20.504Z",
+ "generated_at": "2026-12-24T01:18:29.684Z",
  "source": "nocodb",
- "exported_at": "2026-12-24T00:54:58+00:00",
+ "exported_at": "2026-12-24T01:13:13+00:00",
  "counts": {
-  "publications": 26,
-  "presentations": 75,
-  "themes": 8,
+  "publications": 29,
+  "presentations": 78,
+  "themes": 13,
   "people": 15,
   "institutions": 8,
-  "events": 64,
-  "software": 21,
-  "outreach": 24,
-  "news": 48,
+  "events": 67,
+  "software": 27,
+  "outreach": 26,
+  "news": 55,
   "resources": 29
  }
 }
